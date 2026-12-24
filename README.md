@@ -4,7 +4,7 @@ SHARPのポケコンPC-1245・PC-1251・PC-1255で動く、ゲーム向けのBAS
 
 [![CAVE FLYの画面](videos/fly.gif)](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/fly.bas&run)
 
-**[ブラウザで遊ぶ](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/fly.bas&run)** ・ [プログラミングマニュアル](manual.md) ・ [音付きの動画](videos/demo.mp4)
+**[ブラウザで実行](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/fly.bas&run)** ・ [プログラミングマニュアル](manual.md) ・ [音付きの動画](videos/demo.mp4)
 
 - PC-インタープリタのオリジナル版と比べて、代入や計算はPC-1245で約2倍、PC-1251で約3倍、離れた行への`GOTO`は8〜13倍の速さ
 - オリジナル版にはなかった、1ドット単位の横スクロール(`LEFT$`・`RIGHT$`)
@@ -17,16 +17,16 @@ SHARPのポケコンPC-1245・PC-1251・PC-1255で動く、ゲーム向けのBAS
 
 | ゲーム | 機種 | 操作 | デモ | 動画 | カセット音声 |
 |---|---|---|---|---|---|
-| [CAVE FLY](pc1251/fly.bas) | PC-1251・1255 | 8と2で上下 | [遊ぶ](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/fly.bas&run) | [mp4](videos/fly.mp4) | [wav](pc1251/wav/fly.wav) |
-| [UFO SHOT](pc1251/ufo.bas) | PC-1251・1255 | 8と2で上下、ピリオドで発射 | [遊ぶ](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/ufo.bas&run) | [mp4](videos/ufo.mp4) | [wav](pc1251/wav/ufo.wav) |
-| [STAR LINE](pc1251/star.bas) | PC-1251・1255 | 8と2で上下、ピリオドで発射 | [遊ぶ](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/star.bas&run) | | [wav](pc1251/wav/star.wav) |
-| [CAVE DRIFT](pc1251/drift.bas) | PC-1251・1255 | 8と2で上下、4と6で左右 | [遊ぶ](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/drift.bas&run) | | [wav](pc1251/wav/drift.wav) |
-| [JUMP 45](pc1245/jump45.bas) | PC-1245 | 8・2・5・ピリオドで跳ぶ | [遊ぶ](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/jump45.bas&run) | [mp4](videos/jump45.mp4) | [wav](pc1245/wav/jump45.wav) |
-| [SQUASH 45](pc1245/squash45.bas) | PC-1245 | 8と2でラケットを上下 | [遊ぶ](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/squash45.bas&run) | [mp4](videos/squash45.mp4) | [wav](pc1245/wav/squash45.wav) |
-| [STAR LINE 45](pc1245/star45.bas) | PC-1245 | 8と2で上下、ピリオドで発射 | [遊ぶ](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/star45.bas&run) | | [wav](pc1245/wav/star45.wav) |
-| [CAVE LINE 45](pc1245/cave45.bas) | PC-1245 | 8と2で上下 | [遊ぶ](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/cave45.bas&run) | | [wav](pc1245/wav/cave45.wav) |
+| [CAVE FLY](pc1251/fly.bas) | PC-1251・1255 | 8と2で上下 | [実行](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/fly.bas&run) | [mp4](videos/fly.mp4) | [wav](pc1251/wav/fly.wav) |
+| [UFO SHOT](pc1251/ufo.bas) | PC-1251・1255 | 8と2で上下、ピリオドで発射 | [実行](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/ufo.bas&run) | [mp4](videos/ufo.mp4) | [wav](pc1251/wav/ufo.wav) |
+| [STAR LINE](pc1251/star.bas) | PC-1251・1255 | 8と2で上下、ピリオドで発射 | [実行](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/star.bas&run) | | [wav](pc1251/wav/star.wav) |
+| [CAVE DRIFT](pc1251/drift.bas) | PC-1251・1255 | 8と2で上下、4と6で左右 | [実行](https://sc61box.github.io/?model=1251&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1251/drift.bas&run) | | [wav](pc1251/wav/drift.wav) |
+| [JUMP 45](pc1245/jump45.bas) | PC-1245 | 8・2・5・ピリオドで跳ぶ | [実行](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/jump45.bas&run) | [mp4](videos/jump45.mp4) | [wav](pc1245/wav/jump45.wav) |
+| [SQUASH 45](pc1245/squash45.bas) | PC-1245 | 8と2でラケットを上下 | [実行](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/squash45.bas&run) | [mp4](videos/squash45.mp4) | [wav](pc1245/wav/squash45.wav) |
+| [STAR LINE 45](pc1245/star45.bas) | PC-1245 | 8と2で上下、ピリオドで発射 | [実行](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/star45.bas&run) | | [wav](pc1245/wav/star45.wav) |
+| [CAVE LINE 45](pc1245/cave45.bas) | PC-1245 | 8と2で上下 | [実行](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/cave45.bas&run) | | [wav](pc1245/wav/cave45.wav) |
 
-「遊ぶ」のリンクは、ブラウザ版の[sc61box](https://sc61box.github.io/)でゲームをすぐに実行します。sc61boxに残っている前回のプログラムは書き換わります。
+「実行」のリンクは、ブラウザ版の[sc61box](https://sc61box.github.io/)でゲームをすぐに始めます。sc61boxに残っている前回のプログラムは書き換わります。
 
 UFO SHOT
 
@@ -40,13 +40,13 @@ SQUASH 45
 
 ![SQUASH 45の画面](videos/squash45.gif)
 
-## 処理系の本体
+## pcint2のファイル
 
 | | PC-1245 | PC-1251・PC-1255 |
 |---|---|---|
 | 番地 | C202〜C5CF | C0F3〜C5CF |
 | 大きさ | 974バイト | 1,245バイト |
-| ゲーム本文の上限 | 512バイト | 2,241バイト・8,385バイト |
+| プログラムの上限 | 512バイト | 2,241バイト・8,385バイト |
 | ソース | [pcint2.asm](pc1245/pcint2.asm) | [pcint2.asm](pc1251/pcint2.asm) |
 | 番地・コード・命令を並べたダンプ | [pcint2.hex](pc1245/pcint2.hex) | [pcint2.hex](pc1251/pcint2.hex) |
 | 番地とコードだけのダンプ(PGP Memory Dump) | [pcint2.dmp](pc1245/pcint2.dmp) | [pcint2.dmp](pc1251/pcint2.dmp) |
@@ -63,7 +63,7 @@ SQUASH 45
 
 ### カセット音声
 
-RUNモードで、本体、ゲームの順に読み込みます。
+RUNモードで、pcint2、ゲームの順に読み込みます。
 
 1. `CLOAD M`を実行し、pcint2.wavを再生します。
 2. `CLOAD`を実行し、ゲームのwavを再生します。
@@ -71,7 +71,7 @@ RUNモードで、本体、ゲームの順に読み込みます。
 
 ### 自作のゲーム
 
-本体を読み込み、PROモードで本文を行番号付きで入力します。RUNモードで`CALL &C300`を実行すると始まります。書き方は[プログラミングマニュアル](manual.md)にあります。
+pcint2を読み込み、PROモードでゲームのプログラムを行番号付きで入力します。RUNモードで`CALL &C300`を実行すると始まります。書き方は[プログラミングマニュアル](manual.md)にあります。
 
 ### ソースのアセンブル
 
@@ -89,4 +89,4 @@ uv run python tools/asm61860.py <このリポジトリ>/pc1251/pcint2.asm pcint2
 
 PC-Interpreter 2 is a fast machine-code interpreter for a BASIC-like game language on the SHARP PC-1245, PC-1251 and PC-1255 pocket computers. It is based on "PC-インタープリタ" by Fan_PC-1251 (PiO magazine, August 1986). It runs assignments and arithmetic about 2 to 3 times as fast as the original, and adds dot scrolling, overlay drawing with hit detection, simultaneous key reading, subroutines and a 6-digit score counter.
 
-The 遊ぶ links in the table above start each game in the browser. Assembly source, hex dumps, binaries and cassette audio (load with `CLOAD M`, then `CLOAD` the game and press `DEF` `A`) are included. The [manual](manual.md) is in Japanese. Released under the [MIT License](LICENSE).
+The 実行 (Run) links in the table above start each game in the browser. Assembly source, hex dumps, binaries and cassette audio (load with `CLOAD M`, then `CLOAD` the game and press `DEF` `A`) are included. The [manual](manual.md) is in Japanese. Released under the [MIT License](LICENSE).
