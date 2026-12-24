@@ -13,7 +13,7 @@ SHARPのポケコンPC-1245・PC-1251・PC-1255で動く、ゲーム向けのBAS
 - サブルーチン(`GOSUB`・`RETURN`)
 - 変数の値の表示(`PRINT`)と、6桁の得点の計算(`DMS`)
 
-## 見本のゲーム
+## サンプルプログラム
 
 | ゲーム | 機種 | 操作 | デモ | 動画 | カセット音声 |
 |---|---|---|---|---|---|
@@ -27,6 +27,18 @@ SHARPのポケコンPC-1245・PC-1251・PC-1255で動く、ゲーム向けのBAS
 | [CAVE LINE 45](pc1245/cave45.bas) | PC-1245 | 8と2で上下 | [実行](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/cave45.bas&run) | | [wav](pc1245/wav/cave45.wav) |
 
 「実行」のリンクは、ブラウザ版の[sc61box](https://sc61box.github.io/)でゲームをすぐに始めます。sc61boxに残っている前回のプログラムは書き換わります。
+
+### 矢印キーでの操作
+
+sc61boxでサンプルプログラムを読み込むと、パソコンの矢印キーが8・2・4・6のキーになります。テンキーのないパソコンでも、そのまま矢印キーで操作できます。数字キーも使えます。
+
+| ポケコンのキー | 8 | 2 | 4 | 6 |
+|---|---|---|---|---|
+| パソコンのキー | ↑ | ↓ | ← | → |
+
+プログラムの行を直すときなど、矢印キーを元の↑↓◀▶に戻したいときは、Macでは`Command`+`K`、Windowsでは`Ctrl`+`K`を押します。もう一度押すと8・2・4・6になります。
+
+自分で作ったゲームも、`.bas`ファイルに`# arrows: 8246`の行を書いておくと、読み込んだときに矢印キーが8・2・4・6になります。sc61boxのデスクトップ版では、0.7.14から使えます。
 
 UFO SHOT
 
@@ -59,7 +71,7 @@ SQUASH 45
 
 ### sc61box
 
-[sc61box](https://github.com/woriguchi/sc61box)の0.7.12以降で見本の.basを開くと、同じフォルダのpcint2.hexも読み込まれます。ブラウザ版では、.basとpcint2.hexを一緒に選びます。RUNモードで`DEF`、`A`の順に押すと始まります。
+[sc61box](https://github.com/woriguchi/sc61box)の0.7.12以降でサンプルプログラムの.basを開くと、同じフォルダのpcint2.hexも読み込まれます。ブラウザ版では、.basとpcint2.hexを一緒に選びます。RUNモードで`DEF`、`A`の順に押すと始まります。
 
 ### カセット音声
 
@@ -89,4 +101,4 @@ uv run python tools/asm61860.py <このリポジトリ>/pc1251/pcint2.asm pcint2
 
 PC-Interpreter 2 is a fast machine-code interpreter for a BASIC-like game language on the SHARP PC-1245, PC-1251 and PC-1255 pocket computers. It is based on "PC-インタープリタ" by Fan_PC-1251 (PiO magazine, August 1986). It runs assignments and arithmetic about 2 to 3 times as fast as the original, and adds dot scrolling, overlay drawing with hit detection, simultaneous key reading, subroutines and a 6-digit score counter.
 
-The 実行 (Run) links in the table above start each game in the browser. Assembly source, hex dumps, binaries and cassette audio (load with `CLOAD M`, then `CLOAD` the game and press `DEF` `A`) are included. The [manual](manual.md) is in Japanese. Released under the [MIT License](LICENSE).
+The 実行 (Run) links in the table above start each game in the browser. The arrow keys work as 8, 2, 4 and 6 in these games; press Command+K on a Mac or Ctrl+K on Windows to switch them back. Assembly source, hex dumps, binaries and cassette audio (load with `CLOAD M`, then `CLOAD` the game and press `DEF` `A`) are included. The [manual](manual.md) is in Japanese. Released under the [MIT License](LICENSE).

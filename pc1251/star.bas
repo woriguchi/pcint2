@@ -3,9 +3,10 @@
 # norom: basic
 # hex: pcint2.hex
 # pad: dpup=8 dpdown=2 a=. start=ENTER back=BRK
+# arrows: 8246
 # run: RUN 900
-# help: 8・2で上下、.で撃つ(同時に押せる)。右から来る敵を撃つ。左端まで3回来られると終わり
-# PC-インタープリタ2で加えた機能(KEY、GRAD、DMS、GOSUB、PRINTの変数、配列への並びの代入)の見本。
+# help: ↑・↓(8・2)で上下、.で撃つ(同時に押せる)。右から来る敵を撃つ。左端まで3回来られると終わり
+# PC-インタープリタ2で加えた機能(KEY、GRAD、DMS、GOSUB、PRINTの変数、配列への連続代入)のサンプルプログラム。
 10 CLEAR:COS:P=04:L=03:GOSUB 80:I=30:I)=01,02,04,08,10
 12 I=10:I)=57,37,47:I=20:I)=01,04,10
 14 FOR 02:J=I-10:GRAD J),05*I),02*I):I=I+01:NEXT

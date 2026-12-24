@@ -3,8 +3,9 @@
 # norom: basic
 # hex: pcint2.hex
 # pad: dpup=8 dpdown=2 dpleft=4 dpright=6 start=ENTER back=BRK
+# arrows: 8246
 # run: RUN 900
-# help: 4・6で左右、8・2で上下(同時に押せる)。左右の洞窟の宝(点)を7つ取り、天井のない基地へ戻ると次の面。壁・敵・時間切れで1機失う
+# help: 矢印キー(4・6で左右、8・2で上下。同時に押せる)で動く。左右の洞窟の宝(点)を7つ取り、天井のない基地へ戻ると次の面。壁・敵・時間切れで1機失う
 1 CLEAR:COS:PRINT "CAVE DRIFT   HIT ANY KEY":STOP:L=03:G=01
 2 GOSUB 70:R=07
 3 GOSUB 80:P=4D:Q=08:H=18:E=50:D=01:K=FF:S=7F:F=01:IF G>02 THEN F=00

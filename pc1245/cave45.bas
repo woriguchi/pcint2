@@ -3,8 +3,9 @@
 # norom: basic
 # hex: pcint2.hex
 # pad: dpup=8 dpdown=2 start=ENTER back=BRK
+# arrows: 8246
 # run: RUN 900
-# help: 8で上、2で下。1押しで1段。3点の機体を壁に当てずに進む。最後に距離を4桁で表示。キーを押すとBASICへ。
+# help: ↑(8)で上、↓(2)で下。1押しで1段。3点の機体を壁に当てずに進む。最後に距離を4桁で表示。キーを押すとBASICへ。
 1 CLEAR COS I10 I)78,71,63,47,0F T12 P08
 2 GRAD 09,P,P,P
 3 FOR 05 K KEY 84 AND 06 LEFT$ T) GRAD 08,P,P,P

@@ -3,8 +3,9 @@
 # norom: basic
 # hex: pcint2.hex
 # pad: dpup=8 dpdown=2 a=. start=ENTER back=BRK
+# arrows: 8246
 # run: RUN 900
-# help: 8・2で上下、.で発射。3機逃すと終了。右端は残機と得点。キーを押すとBASICに戻る。
+# help: ↑・↓(8・2)で上下、.で発射。3機逃すと終了。右端は残機と得点。キーを押すとBASICに戻る。
 # pcint2/pc1251/star.bas を16桁用に短縮。得点は下2桁。
 1 CLEAR COS P04 L03 GOSUB 80 I30 I)01,02,04,08,10
 2 I10 I)39,29,19 I20 I)01,04,10
