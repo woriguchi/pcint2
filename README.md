@@ -31,8 +31,8 @@ PC-1245版は974バイトで、オリジナル版の976バイトより小さく�
 | [CAVE LINE 45](pc1245/cave45.bas) | PC-1245 | 8と2で上下 | [実行](https://sc61box.github.io/?model=1245&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245/cave45.bas&run) | | [wav](pc1245/wav/cave45.wav) |
 | [JUMP 50](pc1250/jump50.bas) | PC-1250 | 8・2・5・ピリオドで跳ぶ | [実行](https://sc61box.github.io/?model=1250&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1250/jump50.bas&run) | | [wav](pc1250/wav/jump50.wav) |
 | [SQUASH 50](pc1250/squash50.bas) | PC-1250 | 8と2でラケットを上下 | [実行](https://sc61box.github.io/?model=1250&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1250/squash50.bas&run) | | [wav](pc1250/wav/squash50.wav) |
-| [CAVE FLY](pc1245x/fly.bas) | PC-1245(増設RAM版) | 8と2で上下 | | | [wav](pc1245x/wav/fly.wav) |
-| [UFO SHOT](pc1245x/ufo.bas) | PC-1245(増設RAM版) | 8と2で上下、ピリオドで発射 | | | [wav](pc1245x/wav/ufo.wav) |
+| [CAVE FLY](pc1245x/fly.bas) | PC-1245(増設RAM版) | 8と2で上下 | [実行](https://sc61box.github.io/?model=1245x&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245x/fly.bas&run) | | [wav](pc1245x/wav/fly.wav) |
+| [UFO SHOT](pc1245x/ufo.bas) | PC-1245(増設RAM版) | 8と2で上下、ピリオドで発射 | [実行](https://sc61box.github.io/?model=1245x&load=https://raw.githubusercontent.com/woriguchi/pcint2/main/pc1245x/ufo.bas&run) | | [wav](pc1245x/wav/ufo.wav) |
 
 「実行」のリンクは、ブラウザ版の[sc61box](https://sc61box.github.io/)でゲームをすぐに始めます。sc61boxに残っている前回のプログラムは書き換わります。
 
@@ -87,7 +87,9 @@ PC-1250版は、PC-1245版の画面を120列、24桁に広げたものです。�
 - 式や命令の速さもPC-1251/1255版と同じです。
 - 画面は80列に合わせてあり、`LEFT$`で描いた列は右端にすぐ出ます。1ドットのスクロールは約8msです。
 
-**増設していないPC-1245では使わないでください。** プログラムとpcint2の番地が重なり、暴走します。sc61boxにはRAMを増設したPC-1245がないので、増設RAM版は実機用です。
+**増設していないPC-1245では使わないでください。** プログラムとpcint2の番地が重なり、暴走します。
+
+sc61boxで動かすときは、機種に「PC-1245(RAM 18KB)」を選びます(デスクトップ版は0.7.15以降で、`--model 1245x`を付けて起動します)。上の表の「実行」のリンクでは、この機種が自動で選ばれます。
 
 ## 使い方
 

@@ -1,5 +1,5 @@
 # title: UFO SHOT(PC-インタープリタ2、増設RAM版、シューティング)
-# model: 1245
+# model: 1245x
 # norom: basic
 # hex: pcint2.hex
 # pad: dpup=8 dpdown=2 a=. start=ENTER back=BRK

@@ -5,7 +5,7 @@ COLS  EQU 120          ; 液晶の列数。80にするとRAMを増設したPC-12
 # PiO 1986年8月号「PC-インタープリタ」(Fan_PC-1251氏作)をもとにしたpcint2の1251・1255版。
       ELSE
 # title: PC-インタープリタ2 PC-1245増設RAM版 1254 B
-# model: 1245
+# model: 1245x
 # PiO 1986年8月号「PC-インタープリタ」(Fan_PC-1251氏作)をもとにしたpcint2の、RAMを増設したPC-1245用の版。
       ENDIF
 ; 末尾はC5CF。CALL &C300 で開始。C303は復帰するだけ。

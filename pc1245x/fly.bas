@@ -1,5 +1,5 @@
 # title: CAVE FLY(PC-インタープリタ2、増設RAM版、横スクロール)
-# model: 1245
+# model: 1245x
 # norom: basic
 # hex: pcint2.hex
 # pad: dpup=8 dpdown=2 a=8 b=2 start=ENTER back=BRK
