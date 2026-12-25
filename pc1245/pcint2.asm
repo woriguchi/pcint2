@@ -1,4 +1,6 @@
 FAST  EQU 1            ; 1ならNEXTも直接判定。0なら表に戻して1バイト節約
+COLS  EQU 80           ; 液晶の列数。120にするとPC-1250用になる
+      IF COLS - 120
       IF FAST
 # title: PC-インタープリタ2 PC-1245 974 B
       ELSE
@@ -6,6 +8,11 @@ FAST  EQU 1            ; 1ならNEXTも直接判定。0なら表に戻して1バ
       ENDIF
 # model: 1245
 # PiO 1986年8月号「PC-インタープリタ」(Fan_PC-1251氏作)をもとにしたpcint2の1245版。
+      ELSE
+# title: PC-インタープリタ2 PC-1250 974 B
+# model: 1250
+# PiO 1986年8月号「PC-インタープリタ」(Fan_PC-1251氏作)をもとにしたpcint2の1250版。
+      ENDIF
 ; CALL &C300 で開始。C303は内部用。
 ; 00)〜85) はC600〜C685、86)〜9F) は変数A〜Z。
 ACC   EQU &0E          ; 式の値。0C・0Dを分岐先に空けておく
@@ -305,7 +312,11 @@ DGX:  LP   CUR
 ; SQR　79列目から0列目まで。LOOPのカウンタがそのまま列番号になる。
 ; 最初に右側を処理するので、C2DのLP 3でPはBを指す。左側ではそのPを保つ。
 ; 1列分の8ビットをFFhから引き、同じ番地に戻す。W、カーソル、Xは不変。
+      IF COLS - 120
 HSQR: LIA  79
+      ELSE
+HSQR: LIA  119
+      ENDIF
       PUSH
 SQ1:  POP
       PUSH
@@ -610,11 +621,19 @@ DV:   INCB
       JR   EV2
 
 ; 1ドット左へ。右端のF868から20列、続けて60列。回数は組数から1を引き、後半から積む
+      IF COLS - 120
 HLEF: LIA  29
       PUSH
       LIA  9
       PUSH
       LIA  &68
+      ELSE
+HLEF: LIA  29
+      PUSH
+      LIA  29
+      PUSH
+      LIA  &40
+      ENDIF
       JR   HSCR
 
 ; 外れた行の終わりを探す。直後のGO3で次の行の番号を調べる。
@@ -727,7 +746,11 @@ EVO:  ADM
       JR   EV2
 
 ; 1ドット右へ。左端のF800から60列、続けて20列
+      IF COLS - 120
 HRIG: LIA  9
+      ELSE
+HRIG: LIA  29
+      ENDIF
       PUSH
       LIA  29
       PUSH
@@ -786,7 +809,11 @@ PUT:  LP   TMP
       EXAM
       LP   PCOL
       LDM
+      IF COLS - 120
       CPIA 80
+      ELSE
+      CPIA 120
+      ENDIF
       JRNC PUR
       INCI
       CALL C2D

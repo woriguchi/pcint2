@@ -1,6 +1,13 @@
+COLS  EQU 120          ; 液晶の列数。80にするとRAMを増設したPC-1245用になる
+      IF COLS - 80
 # title: PC-インタープリタ2 PC-1251・1255 1245 B
 # model: 1251,1255
 # PiO 1986年8月号「PC-インタープリタ」(Fan_PC-1251氏作)をもとにしたpcint2の1251・1255版。
+      ELSE
+# title: PC-インタープリタ2 PC-1245増設RAM版 1254 B
+# model: 1245
+# PiO 1986年8月号「PC-インタープリタ」(Fan_PC-1251氏作)をもとにしたpcint2の、RAMを増設したPC-1245用の版。
+      ENDIF
 ; 末尾はC5CF。CALL &C300 で開始。C303は復帰するだけ。
 ; 配列00)〜85)はC600〜C685。退避した変数A〜ZはC686〜C69F。
 ; DB &56 はREAD。直後のLIIの命令コード00hをAにも読み込む。
@@ -20,7 +27,11 @@ FCNT  EQU &3B          ; FORの残り回数
 GSP   EQU &3C          ; GOSUBの段の数×2
 SLOTS EQU 11           ; 分岐先の記録数。末尾のCACHEと合わせる
 GSTK  EQU &3D          ; GOSUBの段(2バイト×5)
+      IF COLS - 80
       ORG &C0F3
+      ELSE
+      ORG &C0EA
+      ENDIF
 
 ; 分岐先、IFの右辺、WITH用。結果はACC、PはACC、XとDPは次の字。Aの値は返さない。
 ; 数字2桁のときは直接まとめる。後ろが26h〜45hまたは66h〜85hなら通常の式評価へ。
@@ -183,6 +194,7 @@ FALL2: DX
 FALL1: LDD
       JR   EVALD
 
+      IF COLS - 80
 ; RIGHT$ n　液晶を1ドット右へ送り、左端にnを入れる
 HRIG: CLRA
       DB   &10             ; LIDPのコード。次の2バイトを読み飛ばす
@@ -198,6 +210,30 @@ HSCR: LIB  &F8
       PUSH
       LP   ACC
       LDM
+
+      ELSE
+
+; RIGHT$ n　液晶を1ドット右へ送り、左端にnを入れる。回数−1を後半から積む
+HRIG: LIA  4
+      PUSH
+      LIA  14
+      PUSH
+      CLRA
+      JR   HSCR
+
+; LEFT$ n　液晶を1ドット左へ送り、右端の列(F868h)にnを入れる
+HLEF: LIA  14
+      PUSH
+      LIA  4
+      PUSH
+      LIA  &68
+
+; 60列を15回、20列を5回に分け、1回に4列ずつ処理する
+HSCR: LIB  &F8
+      CAL  &11F5
+      LP   ACC
+      LDM
+      ENDIF
 
 ; 1列目は旧値をACCに読み、Aを書く。2列目は旧値をAに読み、ACCを書く
 LF1:  IY
@@ -934,7 +970,11 @@ PUT:  LP   TMP
       LDM
       CPIA &3C
       JRC  PUT1
+      IF COLS - 80
       CPIA 120
+      ELSE
+      CPIA 80
+      ENDIF
       JRNC PUR
       LIB  &B7
       LP   3
